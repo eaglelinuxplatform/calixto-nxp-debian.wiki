@@ -31,7 +31,7 @@
 
 > **Download the required Debian Filesystem**
    
-* [Debian Bookworm](https://drive.google.com/file/d/1YpnK8TGYSb90ca6okag9O42R4tdpmvjU/view?usp=sharing)
+* [Debian Bookworm](https://drive.google.com/file/d/1uU_TFH9gs0cJhEGYfYORN3V7fh2TWoBV/view?usp=drive_link)
 
 > **Copy the Filesystem tarball to Target Image folder**
 
